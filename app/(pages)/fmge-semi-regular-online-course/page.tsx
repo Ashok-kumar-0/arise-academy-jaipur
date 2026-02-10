@@ -1,5 +1,3 @@
-"use client";
-
 import { fmgeSemiRegularOnlineCourse } from "../_data/cources/CourcesData";
 import Link from "next/link";
 import AOS from "aos";
