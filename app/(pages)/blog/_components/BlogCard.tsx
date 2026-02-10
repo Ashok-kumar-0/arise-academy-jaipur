@@ -16,7 +16,7 @@ function BlogCard({ image, slug, title, description, tags,index }: BlogCardProps
   return (
     <Link
       href={`/blog/${slug}`}
-      className="group block max-w-sm rounded overflow-hidden shadow-lg 
+      className="group relative max-w-sm rounded overflow-hidden shadow-lg 
   transition-all duration-300 hover:shadow-xl hover:-translate-y-1 pointer"
       data-aos="fade-up"
       data-aos-delay={index * 200}

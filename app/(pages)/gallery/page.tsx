@@ -73,7 +73,7 @@ function Gallery() {
                   </div>
             
           </div>
-          <div className="flex items-start justify-center  my-5">
+          <div className="flex items-start justify-center px-4  my-5">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {GalleryData.map((blog, index) => (
               <div key={blog.id} data-aos="fade-up"

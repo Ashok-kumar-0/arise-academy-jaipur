@@ -73,7 +73,7 @@ function Blog() {
               </div>
         
       </div>
-      <div className="flex items-start justify-center  my-5">
+      <div className="flex items-start justify-center px-4  my-5">
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {blogData.map((blog,index) => (
           <BlogCard
