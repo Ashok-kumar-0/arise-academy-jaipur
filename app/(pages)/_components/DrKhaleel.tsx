@@ -3,11 +3,11 @@ import Image from "next/image";
 
 function DrKhaleel() {
   return (
-    <section className="w-full bg-white text-black  px-auto">
+    <section className="w-full bg-white text-black  px-auto mb-6">
       <div className="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center px-10 gap-10">
 
         {/* Text Content */}
-        <div className="md:w-[80%] text-center " data-aos="fade-bottom">
+        <div className="md:w-[80%] text-center " data-aos="fade-bottom" data-aos-delay={200}>
           <p className="text-sm md:text-lg leading-relaxed md:mb-6">
             “To achieve its social mission, the institution recognizes its
             responsibility to contribute to the advancement of the medical field
@@ -24,7 +24,7 @@ function DrKhaleel() {
         </div>
 
         {/* Image */}
-        <div className="md:w-1/2 flex justify-center" data-aos="fade-top" >
+        <div className="md:w-1/2 flex justify-center" data-aos="fade-top" data-aos-delay={250}>
           <Image
             src="/images/DrKhaleel.png"
             alt="Dr. Khaleel"
