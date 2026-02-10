@@ -65,7 +65,7 @@ const courses = [
 
 export default function CoursesSection() {
   return (
-    <section className="p-2 md:p-10 bg-green-50 ">
+    <section className="p-2 mb-6 md:p-10 bg-green-50 ">
       {/* Heading */}
         <div className="mb-10 mx-auto  md:px-5">
           <h2 className="text-blue-950 text-4xl lg:text-5xl font-semibold mb-4 hover-text">
