@@ -14,39 +14,45 @@ export default function Navbar() {
 
   const pathname = usePathname();
 
-  const navItems = ["Home", "Courses", "Contact Us", "Registration Fees", "Blog", "Gallery"];
+  const navItems = [
+    "Home",
+    "Courses",
+    "Contact Us",
+    "Registration Fees",
+    "Blog",
+    "Gallery",
+  ];
 
- const courseItems = [
-  {
-    label: "FMGE Rapid Revision",
-    href: "/fmge-rapid-revision",
-  },
-  {
-    label: "FMGE Regular Course",
-    href: "/fmge-regular-course",
-  },
-  {
-    label: "FMGE Regular Online Course",
-    href: "/fmge-regular-online-course",
-  },
-  {
-    label: "FMGE Semi Regular Course",
-    href: "/fmge-semi-regular-course",
-  },
-  {
-    label: "FMGE Semi Regular Online Course",
-    href: "/fmge-semi-regular-online-course",
-  },
-  {
-    label: "FMGE Test Discussion Course",
-    href: "/fmge-test-discussion-course",
-  },
-  {
-    label: "FMGE Vacational Course",
-    href: "/fmge-vacational-course",
-  },
-];
-
+  const courseItems = [
+    {
+      label: "FMGE Rapid Revision",
+      href: "/fmge-rapid-revision",
+    },
+    {
+      label: "FMGE Regular Course",
+      href: "/fmge-regular-course",
+    },
+    {
+      label: "FMGE Regular Online Course",
+      href: "/fmge-regular-online-course",
+    },
+    {
+      label: "FMGE Semi Regular Course",
+      href: "/fmge-semi-regular-course",
+    },
+    {
+      label: "FMGE Semi Regular Online Course",
+      href: "/fmge-semi-regular-online-course",
+    },
+    {
+      label: "FMGE Test Discussion Course",
+      href: "/fmge-test-discussion-course",
+    },
+    {
+      label: "FMGE Vacational Course",
+      href: "/fmge-vacational-course",
+    },
+  ];
 
   const getHref = (item: string) =>
     item === "Home" ? "/" : `/${item.toLowerCase().replace(/\s+/g, "-")}`;
@@ -69,23 +75,27 @@ export default function Navbar() {
   }, [open]);
 
   return (
+    <>
     <header className="sticky top-0 z-50 text-black bg-white/90 backdrop-blur shadow-sm ">
       <nav className="max-w-7xl mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
-
           {/* Logo */}
           <div className="flex items-center gap-2">
             {!logoError ? (
-              <Link href="/"><Image
-                src="/arise-logo.png"
-                alt="Arise Medical Academy Logo"
-                width={150}
-                height={50}
-                priority
-                onError={() => setLogoError(true)}
-              /></Link>
+              <Link href="/">
+                <Image
+                  src="/arise-logo.png"
+                  alt="Arise Medical Academy Logo"
+                  width={150}
+                  height={50}
+                  priority
+                  onError={() => setLogoError(true)}
+                />
+              </Link>
             ) : (
-              <Link href="/"><span className="text-xl font-bold text-blue-700">ARISE</span></Link>
+              <Link href="/">
+                <span className="text-xl font-bold text-blue-700">ARISE</span>
+              </Link>
             )}
           </div>
 
@@ -98,9 +108,9 @@ export default function Navbar() {
                     <span className="cursor-pointer flex items-center gap-1 transition group-hover:text-blue-700">
                       Courses
                       <ChevronDown
-                          size={14}
-                          className="transition-transform duration-200 group-hover:rotate-180"
-                        />
+                        size={14}
+                        className="transition-transform duration-200 group-hover:rotate-180"
+                      />
                     </span>
 
                     {/* Hover Dropdown */}
@@ -131,15 +141,17 @@ export default function Navbar() {
                 <Link
                   key={item}
                   href={href}
-                  className={`relative group transition ${active ? "text-blue-700 font-semibold" : ""
-                    }`}
+                  className={`relative group transition ${
+                    active ? "text-blue-700 font-semibold" : ""
+                  }`}
                 >
                   <span>{item}</span>
                   <span
-                    className={`absolute left-0 -bottom-1 h-0.5 transition-all ${active
+                    className={`absolute left-0 -bottom-1 h-0.5 transition-all ${
+                      active
                         ? "w-full bg-blue-700"
                         : "w-0 bg-blue-700 group-hover:w-full"
-                      }`}
+                    }`}
                   />
                 </Link>
               );
@@ -169,8 +181,9 @@ export default function Navbar() {
 
       {/* Mobile Overlay */}
       <div
-        className={`fixed inset-0 z-40 bg-black/40 transition-opacity md:hidden ${open ? "opacity-100 visible" : "opacity-0 invisible"
-          }`}
+        className={`fixed inset-0 z-40 bg-black/40 transition-opacity md:hidden ${
+          open ? "opacity-100 visible" : "opacity-0 invisible"
+        }`}
         onClick={() => {
           setOpen(false);
           setMobileCoursesOpen(false);
@@ -178,9 +191,14 @@ export default function Navbar() {
       />
 
       {/* Mobile Slide Menu */}
-      <aside
-        className={`fixed top-0 right-0 z-50 h-full w-72 bg-white shadow-xl transform transition-transform duration-300 md:hidden ${open ? "translate-x-0" : "translate-x-full hidden"
-          }`}
+      
+    </header>
+    <aside
+        className={`fixed top-0 right-0 z-50 h-full w-72 bg-white shadow-xl 
+          transform transition-transform duration-300 ease-in-out
+          md:hidden
+          ${open ? "translate-x-0" : "translate-x-full"}
+          `}
       >
         <div className="flex items-center justify-between px-4 h-16 border-b">
           {!logoError ? (
@@ -213,16 +231,17 @@ export default function Navbar() {
               return (
                 <div key={item} className="space-y-1">
                   <button
-                    onClick={() =>
-                      setMobileCoursesOpen(!mobileCoursesOpen)
-                    }
+                    onClick={() => setMobileCoursesOpen(!mobileCoursesOpen)}
                     className="w-full flex items-center justify-between px-3 py-2 font-semibold text-gray-700 hover:bg-blue-50 rounded-lg transition "
                   >
                     Courses
-                      <ChevronDown
-                        size={14}
-                        className={'transition-transform duration-200 ' + (mobileCoursesOpen ? 'rotate-180' : '')}
-                      />
+                    <ChevronDown
+                      size={14}
+                      className={
+                        "transition-transform duration-200 " +
+                        (mobileCoursesOpen ? "rotate-180" : "")
+                      }
+                    />
                   </button>
 
                   {mobileCoursesOpen && (
@@ -257,10 +276,11 @@ export default function Navbar() {
                   setOpen(false);
                   setMobileCoursesOpen(false);
                 }}
-                className={`px-3 py-2 rounded-lg transition ${active
+                className={`px-3 py-2 rounded-lg transition ${
+                  active
                     ? "bg-blue-50 text-blue-700 font-semibold"
                     : "hover:bg-blue-50 hover:text-blue-600"
-                  }`}
+                }`}
               >
                 {item}
               </Link>
@@ -279,6 +299,6 @@ export default function Navbar() {
           </Link>
         </div>
       </aside>
-    </header>
+      </>
   );
 }
