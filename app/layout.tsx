@@ -21,7 +21,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: {
     default: "Arise Medical Academy Jaipur",
-    template: "%s | Arise Medical Academy Jaipur",
+    template: "%s",
   },
   description: "Arise Medical Academy Jaipur",
   
