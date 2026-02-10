@@ -7,7 +7,7 @@ function DrKhaleel() {
       <div className="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center px-10 gap-10">
 
         {/* Text Content */}
-        <div className="md:w-[80%] text-center " data-aos="fade-right">
+        <div className="md:w-[80%] text-center " data-aos="fade-bottom">
           <p className="text-sm md:text-lg leading-relaxed md:mb-6">
             “To achieve its social mission, the institution recognizes its
             responsibility to contribute to the advancement of the medical field
@@ -24,7 +24,7 @@ function DrKhaleel() {
         </div>
 
         {/* Image */}
-        <div className="md:w-1/2 flex justify-center" data-aos="fade-left" >
+        <div className="md:w-1/2 flex justify-center" data-aos="fade-top" >
           <Image
             src="/images/DrKhaleel.png"
             alt="Dr. Khaleel"
