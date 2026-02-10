@@ -3,11 +3,7 @@ import ContactForm from "./_components/contact-form";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: {
-    default: "Contact Us - Arise Medical Academy Jaipur",
-    template: "%s | Arise Medical Academy Jaipur",
-  },
-
+  title:"Contact Us - Arise Medical Academy Jaipur",
   description: "Best FMGE Acedemy in Jaipur | Arise Medical Academy Jaipur",
 
   keywords: [
@@ -51,7 +47,6 @@ export const metadata: Metadata = {
     images: ["/images/contact-us.webp"],
   },
 
-  metadataBase: new URL("http://localhost:3000/"),
 };
 
 function ContactUs() {

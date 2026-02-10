@@ -6,11 +6,7 @@ import type { Metadata } from "next";
 
 
 export const metadata: Metadata = {
-  title: {
-    default: "Blog Page - Arise Medical Academy Jaipur",
-    template: "%s | Arise Medical Academy Jaipur",
-  },
-
+  title:  "Blog Page - Arise Medical Academy Jaipur",
   description: "Arise Medical Academy Jaipur",
 
   keywords: [
@@ -54,7 +50,6 @@ export const metadata: Metadata = {
     images: ["/images/blog-image.jpeg"],
   },
 
-  metadataBase: new URL("http://localhost:3000/"),
 };
 
 function Blog() {

@@ -1,10 +1,57 @@
-"use client";
-
-import { useEffect } from "react";
 import { fmgeRegularOnlineCourse } from "../_data/cources/CourcesData";
 import Link from "next/link";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import type { Metadata } from "next";
+
+
+export const metadata: Metadata = {
+  title:"FMGE Regular Online Course - Arise Medical Academy Jaipur",
+  description: "Arise Medical Academy Jaipur",
+
+  keywords: [
+    "blog",
+    "best medical academy in jaipur",
+    "Arise Medical Academy Jaipur",
+    "FMGE Regular Online Course",
+  ],
+
+  alternates: {
+    canonical: "/fmge-regular-online-course",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+
+  openGraph: {
+    type: "website",
+    siteName: "Arise Medical Academy Jaipur",
+    url: "/",
+    images: [
+      {
+        url: "/images/blog-image.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Arise Medical Academy Jaipur Blog",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/blog-image.jpeg"],
+  },
+
+};
 
 export default function FMGERegularOnlineCourse() {
   return (

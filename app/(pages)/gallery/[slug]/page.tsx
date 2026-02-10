@@ -30,10 +30,7 @@ export async function generateMetadata({
     /* =======================
        BASIC SEO
     ======================== */
-    title: {
-      default: gallery.title.slice(0,100),
-      template: "%s | Arise Medical Academy Jaipur",
-    },
+    title: gallery.title.slice(0,100),
     description: gallery.description.slice(0,200),
     keywords: gallery.tags,
     publisher: "Arise Medical Academy Jaipur",
@@ -93,7 +90,6 @@ export async function generateMetadata({
     /* =======================
        BASE URL
     ======================== */
-    metadataBase: new URL("https://arisejaipur.com"),
   };
 }
 
